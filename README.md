@@ -23,7 +23,7 @@
 ### 安全性与兼容性 / Compatibility
 - **极简无冲突**：仅修改 **1 个 EBX 资源**（`gameplay/weapons/common/bullets/762x54mmr_pistol`），该弹药文件仅被 Obrez 手枪独占引用，不影响莫辛纳甘步枪或其他任何武器、兵种、AI 或地图层。
 - **全地图安全**：所引用的 `fx_wpn_tracer_tank` 与 `sfx_explosion_medium` 均位于游戏全局公共武器包 `weaponsbundlecommon`，在非 DLC1 地图（亚眠、阿贡森林、西奈沙漠、流血宴厅等）同样 100% 正常触发，不会因缺包崩溃。
-- **可叠加使用**：与 [连发爆炸马蒂尼 Mod (`BF1-Repeating-Martini`)](https://github.com/balacccpbule-ux/BF1-Repeating-Martini) 及其他武器/AI 模组零资产重叠，可直接在 Frosty Mod Manager 中同时启用。
+- **可叠加使用**：与 [连发爆炸马提尼 Mod (`BF1-Repeating-Martini`)](https://github.com/balacccpbule-ux/BF1-Repeating-Martini) 及其他武器/AI 模组零资产重叠，可直接在 Frosty Mod Manager 中同时启用。
 
 ---
 
@@ -57,7 +57,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\Verify-TrueHandCan
 ---
 
 ## 相关模组 / Related Mods
-- [BF1-Repeating-Martini](https://github.com/balacccpbule-ux/BF1-Repeating-Martini) — 连发爆炸马蒂尼（25 发弹匣 · 1.85s 丝滑单周期换弹 · 低扩散低后坐 · 100 伤爆炸弹）
+- [BF1-Repeating-Martini](https://github.com/balacccpbule-ux/BF1-Repeating-Martini) — 连发爆炸马提尼（25 发弹匣 · 1.85s 丝滑单周期换弹 · 低扩散低后坐 · 100 伤爆炸弹）
 - [BF1-Emperor-AI](https://github.com/balacccpbule-ux/BF1-Emperor-AI) — 战地 1 离线人机 AI 增强
 
 ## 免责声明 / Disclaimer
